@@ -1,0 +1,24 @@
+Core requirement:
+3. end game goal - deafeat the boss 
+4. inventory - pick up, carry, list and interact with a minimum of 5 items
+5. 1 interaction with NPC
+6. Players must be able to navigate the game using a simple control system based on the four main points of a compass (north(n), south(s), east(e) & west(w))
+7. each time a location and any available items or interactions is visited a description of the location must be printed to the screen
+8. Once an item has been picked up, or a foe vanquished, subsequent visits to that location must omit the item or npc from the description (or in the case of a slain enemy, change its state to dead in the description)
+
+
+
+semi finish requirement - (object that have started working on it but yet to finish the code)
+2. minimum 9 locations
+
+
+
+
+
+finish requirement
+1. 5 x 5 grid layout 
+
+
+
+
+
