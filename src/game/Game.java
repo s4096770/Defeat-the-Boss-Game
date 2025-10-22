@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 public class Game {
 	public Map map;
-	public Player player;
+	public Player player; 
 	private boolean roomStatus = false;
 	private boolean gameFinished = false;
 
